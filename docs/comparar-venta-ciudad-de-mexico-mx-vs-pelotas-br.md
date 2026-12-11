@@ -1,0 +1,16 @@
+# Venta en Ciudad de México (México) vs Pelotas (Brasil): Ciudad de México (México) es 5,2 veces más cara en dólares (diciembre de 2026)
+
+Comparación del precio mediano de venta de vivienda entre Ciudad de México (México) (US$ 387.095, n = 25.487) y Pelotas (Brasil) (US$ 74.833, n = 599) en diciembre de 2026. Ciudad de México (México) es 5,2 veces más cara que Pelotas (Brasil) en dólares. Por m²: US$ 2.504 frente a US$ 626. Ajustado por poder de compra (PPA), la relación es 0,2. Datos en CSV y JSON (CC BY 4.0).
+
+## Qué dicen los datos
+
+- Por m²: US$ 2.504 en Ciudad de México (México) y US$ 626 en Pelotas (Brasil).
+- Ajustado por PPA: 676.465,7 y 164.633,6 dólares internacionales.
+- Ciudad de México (México): mediana $ 7.650.000 (US$ 387.095).
+- Pelotas (Brasil): mediana R$ 425.000 (US$ 74.833).
+
+**Muestra:** 26.086 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/comparar-venta-ciudad-de-mexico-mx-vs-pelotas-br](https://www.aptologia.com/estudios/comparar-venta-ciudad-de-mexico-mx-vs-pelotas-br)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
